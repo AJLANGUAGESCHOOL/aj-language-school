@@ -45,10 +45,10 @@ export default function Footer() {
                 WhatsApp: +1 415 706 7380
               </a>
               <a
-                href="mailto:english.ajlanguageschool@gmail.com"
+                href="mailto:ajlanguageschoolofficial@gmail.com"
                 className="hover:text-coral transition-colors"
               >
-                english.ajlanguageschool@gmail.com
+                ajlanguageschoolofficial@gmail.com
               </a>
             </div>
             <p className="text-sm text-navy/20">

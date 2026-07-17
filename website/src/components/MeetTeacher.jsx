@@ -58,9 +58,21 @@ export default function MeetTeacher() {
               </p>
             </ScrollReveal>
 
-            <ScrollReveal direction="right" delay={0.4}>
+            <ScrollReveal direction="right" delay={0.40}>
+              <p className="text-base text-navy/45 leading-relaxed mb-4">
+                {t('teacher.bio4')}
+              </p>
+            </ScrollReveal>
+
+            <ScrollReveal direction="right" delay={0.45}>
+              <p className="text-base text-navy/45 leading-relaxed mb-8">
+                {t('teacher.bio5')}
+              </p>
+            </ScrollReveal>
+
+            <ScrollReveal direction="right" delay={0.5}>
               <p className="text-sm font-medium text-navy/60 mb-3">{t('teacher.expertiseTitle')}</p>
-              <div className="flex flex-wrap gap-2 mb-6">
+              <div className="flex flex-wrap gap-2 mb-8">
                 {t('teacher.expertise', { returnObjects: true }).map((item, i) => (
                   <span key={i} className="text-xs font-medium text-coral bg-coral/10 px-3 py-1.5 rounded-full">
                     {item}
@@ -69,10 +81,15 @@ export default function MeetTeacher() {
               </div>
             </ScrollReveal>
 
-            <ScrollReveal direction="right" delay={0.45}>
-              <p className="text-base text-navy/45 leading-relaxed">
-                {t('teacher.bio4')}
-              </p>
+            <ScrollReveal direction="right" delay={0.55}>
+              <p className="text-sm font-medium text-navy/60 mb-3">{t('teacher.specializationsTitle')}</p>
+              <div className="flex flex-wrap gap-2">
+                {t('teacher.specializations', { returnObjects: true }).map((item, i) => (
+                  <span key={i} className="text-xs font-medium text-navy/60 bg-navy/5 px-3 py-1.5 rounded-full">
+                    {item}
+                  </span>
+                ))}
+              </div>
             </ScrollReveal>
           </div>
         </div>

@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
-import { MessageCircle, CreditCard, Video, ArrowRight, Instagram, Facebook } from 'lucide-react'
+import { MessageCircle, Mail, Video, ArrowRight, Instagram, Facebook } from 'lucide-react'
 import ScrollReveal from './ScrollReveal'
 
 export default function Contact() {
@@ -15,11 +15,11 @@ export default function Contact() {
       href: 'https://wa.me/14157067380',
     },
     {
-      icon: <CreditCard size={22} />,
-      title: t('contact.payment'),
-      desc: t('contact.paymentDesc'),
-      detail: 'angela.hyatt.official@gmail.com',
-      href: 'mailto:angela.hyatt.official@gmail.com',
+      icon: <Mail size={22} />,
+      title: t('contact.email'),
+      desc: t('contact.emailDesc'),
+      detail: 'ajlanguageschoolofficial@gmail.com',
+      href: 'mailto:ajlanguageschoolofficial@gmail.com',
     },
     {
       icon: <Video size={22} />,
@@ -108,15 +108,6 @@ export default function Contact() {
               >
                 <Facebook size={16} className="text-coral" />
                 AJ Language School
-              </a>
-              <a
-                href="mailto:english.ajlanguageschool@gmail.com"
-                className="flex items-center gap-2.5 px-5 py-3 bg-pink-50 hover:bg-pink-100 transition-colors duration-300 rounded-full text-sm font-medium text-navy"
-              >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-coral">
-                  <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                </svg>
-                english.ajlanguageschool@gmail.com
               </a>
             </div>
           </div>

@@ -9,69 +9,119 @@
     "enroll": "Inscríbete"
   },
   "hero": {
-    "tagline": "Inglés que lleva tu voz",
+    "tagline": "Impulsando voces",
     "taglineHighlight": "más allá de las fronteras",
-    "subtitle": "Únete a AJ Language School y desarrolla la confianza para comunicarte en inglés — donde sea que la vida te lleve.",
+    "subtitle": "Únete a AJ Language School y desarrolla la confianza para comunicarte en inglés y español — donde sea que la vida te lleve.",
     "explore": "Ver Programas",
     "whatsapp": "Escríbenos por WhatsApp"
   },
   "about": {
     "title": "Sobre AJ Language School",
-    "p1": "AJ Language School se dedica a ayudar a los estudiantes a mejorar sus habilidades de comunicación en inglés a través de lecciones prácticas, dinámicas y de apoyo.",
-    "p3": "El enfoque de la escuela se centra en desarrollar confianza, mejorar la comunicación en la vida real y ayudar a los estudiantes a sentirse cómodos expresándose en inglés — en un ambiente positivo, motivador y orientado a resultados.",
-    "stat1": "Programas",
-    "stat2": "Clases / Semana",
-    "stat3": "Estudiantes / Clase",
-    "stat4": "Minutos por Sesión"
+    "p1": "AJ Language School se dedica a ayudar a los estudiantes a mejorar sus habilidades de comunicación en inglés y español a través de lecciones prácticas, dinámicas y de apoyo.",
+    "p3": "El enfoque de la escuela se centra en desarrollar confianza, mejorar la comunicación en la vida real y ayudar a los estudiantes a sentirse cómodos expresándose en inglés y español — en un ambiente positivo, motivador y orientado a resultados."
+  },
+  "formats": {
+    "sessions": "Sesiones de 45 Minutos",
+    "private": { "label": "Clases Privadas", "value": "1 estudiante por clase" },
+    "semi": { "label": "Semi-Privada", "value": "2 estudiantes por clase" },
+    "small": { "label": "Grupo Pequeño", "value": "4 estudiantes por clase" },
+    "big": { "label": "Grupo Grande", "value": "8 estudiantes por clase" }
   },
   "programs": {
     "title": "Nuestros Programas",
-    "subtitle": "Programas completos de inglés diseñados para cada meta y nivel",
     "contactForPricing": "Contáctanos para precios y disponibilidad",
     "duration": "Duración",
-    "schedule": "3 veces por semana",
-    "students": "10 estudiantes por clase",
+    "translationLabel": "Traducción",
+    "interpretingLabel": "Interpretación",
+    "tabs": {
+      "all": "Todos",
+      "english": "Inglés",
+      "spanish": "Español",
+      "translation": "Traducción e Interpretación"
+    },
     "general": {
       "name": "Inglés General",
       "desc": "Clases grupales para niveles Básico, Intermedio y Avanzado. Cada sesión se enfoca en desarrollar confianza, mejorar la comunicación y ayudar a los estudiantes a sentirse cómodos hablando inglés en situaciones de la vida real.",
-      "session": "Sesiones de 50 minutos",
-      "basic": "Nivel Básico",
-      "intermediate": "Nivel Intermedio",
-      "advanced": "Nivel Avanzado",
-      "year": "1 año"
+      "duration": "12 meses",
+      "levels": ["Nivel Básico", "Nivel Intermedio", "Nivel Avanzado"]
     },
     "academic": {
       "name": "Inglés con Fines Académicos",
       "desc": "Preparación para exámenes TOEFL iBT e IELTS. Desarrolla las habilidades de inglés académico necesarias para el éxito, incluyendo lectura, escritura, comprensión auditiva y expresión oral.",
-      "session": "Sesiones de 50 minutos",
-      "toefl": "Preparación TOEFL iBT",
-      "ielts": "Preparación IELTS",
-      "months": "4 meses"
+      "duration": "6 meses",
+      "levels": ["Preparación TOEFL iBT", "Preparación IELTS"]
     },
     "professional": {
       "name": "Inglés para Profesionales",
       "desc": "Capacitación especializada en inglés para profesionales que desean mejorar sus habilidades de comunicación en industrias específicas para el crecimiento profesional.",
-      "session": "Sesiones de 50 minutos",
-      "business": "Inglés de Negocios",
-      "medical": "Inglés Médico",
-      "tourism": "Inglés para Turismo y Hotelería",
-      "it": "Inglés para TI",
-      "year": "1 año"
+      "duration": "12 meses",
+      "levels": ["Inglés de Negocios", "Inglés Médico", "Inglés para Turismo y Hotelería", "Inglés para TI"]
     },
     "talking": {
       "name": "The Talking Club",
       "desc": "Un taller interactivo de conversación para estudiantes de nivel intermedio y avanzado. Enfocado en fluidez, claridad y uso natural del idioma a través de discusiones guiadas y actividades prácticas de conversación.",
-      "session": "Sesiones de 50 minutos",
-      "enrollment": "Inscripción abierta"
+      "duration": "Inscripción abierta – únete cuando quieras",
+      "levels": []
     },
     "corporate": {
       "name": "Inglés Corporativo",
       "desc": "AJ Language School ofrece capacitación en inglés personalizada para empresas, diseñada para mejorar la comunicación de los empleados en entornos profesionales. Nuestro programa se enfoca en habilidades prácticas del lugar de trabajo como reuniones, correos electrónicos, presentaciones e idioma específico de la industria en campos como Banca, TI, Ingeniería y Medicina. Las clases se imparten en formatos grupales flexibles, con seguimiento del progreso y certificación incluidos para garantizar resultados medibles.",
-      "session": "Sesiones de 50 minutos",
-      "duration": "1 año+",
-      "group": "Capacitación Grupal",
-      "oneOnOne": "Coaching Individual",
-      "intensive": "Talleres Intensivos"
+      "duration": "12 meses",
+      "levels": ["Capacitación Grupal", "Coaching Individual", "Talleres Intensivos"]
+    },
+    "culture": {
+      "name": "Cultura Americana y Británica",
+      "desc": "Un programa de inmersión cultural que explora las tradiciones, la historia, las costumbres y la vida cotidiana de los países de habla inglesa. Los estudiantes mejoran sus habilidades de comunicación mientras adquieren conocimiento cultural sobre Estados Unidos y el Reino Unido.",
+      "duration": "Inscripción abierta – únete cuando quieras",
+      "levels": []
+    },
+    "spGeneral": {
+      "name": "Español General",
+      "desc": "Clases grupales de español diseñadas para niveles Básico, Intermedio y Avanzado. Los estudiantes desarrollan sus habilidades de expresión oral, comprensión auditiva, lectura y escritura mientras ganan confianza y aprenden a comunicarse eficazmente en situaciones de la vida real. Los cursos siguen los niveles MCER (A1–C2) y se enfocan en el español práctico para la comunicación diaria, los viajes y la comprensión cultural.",
+      "duration": "12 meses",
+      "levels": ["Nivel Básico", "Nivel Intermedio", "Nivel Avanzado"]
+    },
+    "spAcademic": {
+      "name": "Español con Fines Académicos",
+      "desc": "Capacitación en español diseñada para estudiantes que necesitan desarrollar las habilidades lingüísticas requeridas para el éxito académico. Los estudiantes mejoran su capacidad para participar en debates académicos, redactar textos formales, realizar presentaciones y comunicarse eficazmente en entornos educativos.",
+      "duration": "6 meses",
+      "levels": ["Habilidades de Español Académico", "Escritura y Presentaciones en Español", "Comunicación Universitaria"]
+    },
+    "spCertification": {
+      "name": "Preparación para Certificación de Español",
+      "desc": "Preparación para la certificación oficial de español, incluyendo la preparación para el examen DELE y la formación de profesores de ELE (Español como Lengua Extranjera). Desarrolla las estrategias, habilidades y confianza necesarias para tener éxito en evaluaciones y enseñanza de español acreditadas.",
+      "duration": "12 meses",
+      "levels": ["Preparación para el Examen DELE", "Formación de Profesores de ELE"]
+    },
+    "spProfessional": {
+      "name": "Español para Profesionales",
+      "desc": "Capacitación especializada en español para profesionales que desean mejorar sus habilidades de comunicación en el trabajo y ampliar sus oportunidades profesionales. Los cursos se enfocan en vocabulario específico de la industria, interacciones profesionales y comunicación efectiva con clientes y colegas de habla hispana.",
+      "duration": "12 meses",
+      "levels": ["Español de Negocios", "Español para TI", "Español Médico", "Español para Turismo y Hotelería", "Español para Educación y Comunidad"]
+    },
+    "spConversation": {
+      "name": "Club de Conversación en Español",
+      "desc": "Un taller interactivo de conversación en español para estudiantes de nivel intermedio y avanzado. Los estudiantes practican la fluidez, la pronunciación y la comunicación natural a través de conversaciones guiadas, discusiones culturales y actividades de habla del mundo real.",
+      "duration": "Inscripción abierta – únete cuando quieras",
+      "levels": []
+    },
+    "spCorporate": {
+      "name": "Español Corporativo",
+      "desc": "AJ Language School ofrece capacitación en español personalizada para empresas y organizaciones que buscan mejorar la comunicación con empleados, clientes y comunidades de habla hispana. Nuestros programas se enfocan en la comunicación práctica del lugar de trabajo, la conciencia cultural y las habilidades lingüísticas específicas de la industria. La capacitación puede adaptarse a diferentes campos, incluyendo salud, negocios, servicio al cliente, educación, hotelería y más.",
+      "duration": "12 meses",
+      "levels": []
+    },
+    "spCulture": {
+      "name": "Español y Cultura Latinoamericana",
+      "desc": "Un programa de inmersión cultural que combina el aprendizaje del idioma español con la rica diversidad del mundo hispanohablante. Los estudiantes exploran tradiciones, historia, comida, música y perspectivas culturales mientras mejoran sus habilidades de comunicación.",
+      "duration": "Inscripción abierta – únete cuando quieras",
+      "levels": ["Cultura Latinoamericana", "Países Hispanohablantes", "Comunicación Cultural"]
+    },
+    "translation": {
+      "name": "Servicios de Traducción e Interpretación",
+      "desc": "AJ Language School ofrece capacitación especializada en traducción e interpretación para estudiantes bilingües y multilingües que desean desarrollar habilidades lingüísticas profesionales. Este programa se enfoca en las técnicas, estrategias y conocimientos culturales necesarios para comunicarse con precisión entre idiomas en entornos académicos, profesionales y comunitarios. Los estudiantes desarrollan habilidades en traducción escrita, interpretación oral, gestión de terminología y comunicación intercultural mientras practican escenarios del mundo real en diferentes industrias.",
+      "translationItems": ["Traducción General", "Traducción Comercial y Profesional", "Traducción Académica", "Traducción Legal y Administrativa", "Traducción Médica"],
+      "interpretingItems": ["Interpretación Consecutiva", "Interpretación Comunitaria", "Interpretación en Salud", "Interpretación de Negocios", "Habilidades de Comunicación Profesional"]
     }
   },
   "included": {
@@ -94,34 +144,48 @@
   },
   "howItWorks": {
     "title": "Cómo Funciona",
-    "subtitle": "Tu camino hacia la fluidez en inglés en 4 simples pasos",
     "step1": "Realiza el Examen de Nivelación",
     "step1Desc": "Completa una entrevista oral de 20 minutos para que podamos entender tu nivel actual.",
     "step2": "Únete a tu Grupo",
-    "step2Desc": "Serás ubicado en el nivel correcto con un grupo pequeño de hasta 10 estudiantes.",
+    "step2Desc": "Serás ubicado en el nivel correcto con un grupo pequeño de hasta 8 estudiantes.",
     "step3": "Asiste a Clases por Zoom",
     "step3Desc": "Únete a sesiones en vivo desde cualquier lugar del mundo.",
     "step4": "Sigue tu Progreso",
     "step4Desc": "Recibe exámenes mensuales, informes de retroalimentación y observa cómo crecen tus habilidades."
   },
   "teacher": {
-    "title": "Conoce a tu Profesora",
+    "title": "Conoce a la Fundadora y CEO",
     "name": "Angela",
-    "role": "Fundadora e Instructora Principal",
+    "role": "Fundadora y CEO",
     "location": "Radicada en los Estados Unidos",
-    "quote": "Creo que cada estudiante tiene una voz que vale la pena compartir con el mundo. Mi objetivo es ayudarte a encontrar la tuya — en inglés.",
-    "bio1": "Angela es una educadora multilingüe experimentada y profesional de negocios internacionales que ha construido su carrera estudiando, viviendo y trabajando en diversos entornos culturales alrededor del mundo. Su trayectoria global le ha permitido desarrollar una profunda comprensión de la adquisición del lenguaje, la comunicación intercultural y los desafíos reales que enfrentan los estudiantes al aprender inglés.",
-    "bio2": "Hablante fluida de cinco idiomas, Angela aporta un enfoque de enseñanza único y empático que va más allá de la gramática y el vocabulario. Crea un ambiente de apoyo, motivación y orientación a resultados donde los estudiantes se sienten seguros, comprendidos y empoderados para crecer.",
-    "bio3": "Angela tiene formación académica en estudios del idioma inglés, Gestión Turística y Administración de Negocios Internacionales, lo que le permite ofrecer capacitación especializada adaptada a necesidades del mundo real.",
-    "bio4": "A través de AJ Language School, los estudiantes reciben no solo instrucción académica de alta calidad, sino también orientación personalizada, apoyo en mentalidad y herramientas prácticas para tener éxito en entornos internacionales. La misión de Angela es ayudar a los estudiantes a acceder a oportunidades globales, desarrollar confianza y comunicarse eficazmente en inglés — sin importar desde dónde empiecen.",
+    "quote": "Creo que cada estudiante tiene una voz que vale la pena compartir con el mundo. Mi misión es crear oportunidades para que las personas se comuniquen, se conecten y crezcan a través del poder del lenguaje.",
+    "bio1": "Angela J. es la Fundadora y CEO de AJ Language School, una empresa de educación de idiomas dedicada a ayudar a los estudiantes a alcanzar sus metas personales, académicas y profesionales a través de programas de inglés y español de alta calidad.",
+    "bio2": "Como antigua instructora de inglés y español, Angela tiene experiencia de primera mano para comprender los desafíos que enfrentan los estudiantes al aprender un nuevo idioma. Sus años de enseñanza han moldeado la filosofía educativa, el diseño curricular y el enfoque centrado en el estudiante de la escuela.",
+    "bio3": "Hablante fluida de cinco idiomas, Angela aporta una perspectiva global desarrollada a través del estudio, la vida y el trabajo en diversos entornos culturales. Sus experiencias internacionales le han permitido desarrollar una profunda comprensión de la adquisición del lenguaje, la comunicación intercultural y la importancia de crear conexiones significativas entre personas de diferentes orígenes.",
+    "bio4": "Con formación académica en estudios del idioma inglés, Gestión Turística y Administración de Negocios Internacionales, Angela combina educación, emprendimiento y comunicación global para crear programas de idiomas innovadores que preparan a los estudiantes para el éxito en el mundo real.",
+    "bio5": "Hoy, como Fundadora y CEO, Angela lidera la visión, la dirección estratégica y la excelencia académica de AJ Language School, asegurando que cada programa refleje el compromiso de la escuela con la calidad, la innovación y el éxito del estudiante.",
     "expertiseTitle": "Áreas de Especialización",
     "expertise": [
+      "Educación en Idioma Inglés",
+      "Educación en Idioma Español"
+    ],
+    "specializationsTitle": "Especialidades",
+    "specializations": [
       "Educación Bilingüe",
-      "Preparación TOEFL",
+      "Preparación TOEFL iBT",
       "Preparación IELTS",
+      "Preparación para el Examen DELE",
+      "Español como Lengua Extranjera (ELE)",
       "Inglés de Negocios y Comunicación Profesional",
+      "Español de Negocios y Comunicación Profesional",
+      "Servicios de Traducción e Interpretación",
+      "Comunicación Intercultural",
+      "Emprendimiento y Desarrollo de Negocios",
+      "Administración de Negocios Internacionales",
+      "Desarrollo de Currículos de Idiomas",
+      "Capacitación Corporativa de Idiomas",
       "Reducción de Acento y Coaching de Fluidez",
-      "Preparación para Entrevistas e Inglés Orientado a la Carrera"
+      "Preparación para Entrevistas y Formación Lingüística Enfocada en la Carrera"
     ]
   },
   "testimonials": {
@@ -130,18 +194,18 @@
   },
   "contact": {
     "title": "¿Listo para Comenzar tu Camino?",
-    "subtitle": "Ponte en contacto y da el primer paso hacia la fluidez en inglés",
+    "subtitle": "Ponte en contacto y da el primer paso hacia la fluidez en inglés y español",
     "whatsapp": "WhatsApp",
     "whatsappDesc": "Chatea con nosotros directamente",
-    "payment": "Pago por PayPal",
-    "paymentDesc": "Pagos simples y seguros",
+    "email": "Correo Electrónico",
+    "emailDesc": "Escríbenos en cualquier momento",
     "classes": "Clases por Zoom",
     "classesDesc": "Aprende desde cualquier lugar del mundo",
     "cta": "Reserva una Clase de Prueba Gratis",
     "followUs": "Síguenos en Redes Sociales"
   },
   "footer": {
-    "tagline": "Inglés que lleva tu voz más allá de las fronteras",
+    "tagline": "AJ Language School, Impulsando voces más allá de las fronteras",
     "rights": "Todos los derechos reservados.",
     "quickLinks": "Enlaces Rápidos",
     "contactInfo": "Información de Contacto"

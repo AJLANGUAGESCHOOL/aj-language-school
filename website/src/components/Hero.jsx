@@ -37,60 +37,18 @@ export default function Hero() {
           </motion.h1>
         </div>
 
-        {/* Logo + Photo side by side (desktop only) */}
-        <div className="hidden lg:grid lg:grid-cols-2 gap-8 items-center mb-16">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.4, ease }}
-            className="flex justify-center"
-          >
-            <img
-              src="/images/logo.png"
-              alt="AJ Language School"
-              className="w-auto" style={{ height: '340px' }}
-            />
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.55, ease }}
-          >
-            <div className="relative max-w-md mx-auto">
-              <img
-                src="/images/angela.jpg"
-                alt="Angela - Founder of AJ Language School"
-                className="w-full h-auto rounded-2xl object-cover"
-              />
-              <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
-                <span className="text-xs font-medium text-white bg-coral/70 backdrop-blur-sm px-3 py-1.5 rounded-full">
-                  Live on Zoom
-                </span>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-
-        {/* Mobile: photo only */}
+        {/* Logo */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.55, ease }}
-          className="lg:hidden mb-12"
+          transition={{ duration: 0.8, delay: 0.4, ease }}
+          className="flex justify-center lg:justify-start mb-16"
         >
-          <div className="relative">
-            <img
-              src="/images/angela.jpg"
-              alt="Angela - Founder of AJ Language School"
-              className="w-full h-auto rounded-2xl object-cover"
-            />
-            <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
-              <span className="text-xs font-medium text-white bg-coral/70 backdrop-blur-sm px-3 py-1.5 rounded-full">
-                Live on Zoom
-              </span>
-            </div>
-          </div>
+          <img
+            src="/images/logo.png"
+            alt="AJ Language School"
+            className="w-auto h-48 lg:h-64"
+          />
         </motion.div>
 
         {/* Subtitle + CTAs */}

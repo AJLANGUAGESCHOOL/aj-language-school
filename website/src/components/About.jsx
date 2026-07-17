@@ -1,15 +1,10 @@
 import { useTranslation } from 'react-i18next'
 import ScrollReveal from './ScrollReveal'
-import AnimatedCounter from './AnimatedCounter'
 
 export default function About() {
   const { t } = useTranslation()
 
-  const stats = [
-    { end: 5, suffix: '', label: t('about.stat1') },
-    { end: 10, suffix: '', label: t('about.stat3') },
-    { end: 50, suffix: '', label: t('about.stat4') },
-  ]
+  const formats = ['private', 'semi', 'small', 'big']
 
   return (
     <section id="about" className="py-28 md:py-40">
@@ -36,21 +31,27 @@ export default function About() {
           </ScrollReveal>
         </div>
 
-        {/* Stats row */}
+        {/* Class formats */}
         <ScrollReveal delay={0.2}>
-          <div className="grid grid-cols-3 md:grid-cols-3 gap-8 md:gap-0">
-            {stats.map((stat, i) => (
-              <div
-                key={i}
-                className={`${i > 0 ? 'md:border-l md:border-warm-gray-dark' : ''} md:px-8 first:md:pl-0 last:md:pr-0`}
-              >
-                <AnimatedCounter
-                  end={stat.end}
-                  suffix={stat.suffix}
-                  label={stat.label}
-                />
-              </div>
-            ))}
+          <div className="border border-warm-gray-dark rounded-2xl p-8 lg:p-12">
+            <p className="font-serif text-2xl lg:text-3xl text-navy mb-8">
+              {t('formats.sessions')}
+            </p>
+            <div className="grid sm:grid-cols-2 gap-x-12 gap-y-5">
+              {formats.map((f) => (
+                <div
+                  key={f}
+                  className="flex items-baseline justify-between gap-4 border-b border-warm-gray-dark pb-4"
+                >
+                  <span className="text-sm lg:text-base font-semibold text-navy">
+                    {t(`formats.${f}.label`)}
+                  </span>
+                  <span className="text-sm text-navy/50 text-right">
+                    {t(`formats.${f}.value`)}
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
         </ScrollReveal>
       </div>

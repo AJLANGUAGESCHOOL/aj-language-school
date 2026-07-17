@@ -1,92 +1,58 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
-import { BookOpen, GraduationCap, Briefcase, MessageSquare, Building2 } from 'lucide-react'
 import ScrollReveal from './ScrollReveal'
 import ProgramCard from './ProgramCard'
 
-const categories = ['all', 'general', 'academic', 'professional', 'talking', 'corporate']
+const categories = ['all', 'english', 'spanish', 'translation']
+
+const programConfig = [
+  { id: 'general', group: 'english', hasLevels: true, hasFormats: true, hasDuration: true },
+  { id: 'academic', group: 'english', hasLevels: true, hasFormats: true, hasDuration: true },
+  { id: 'professional', group: 'english', hasLevels: true, hasFormats: true, hasDuration: true },
+  { id: 'talking', group: 'english', hasLevels: false, hasFormats: true, hasDuration: true },
+  { id: 'corporate', group: 'english', hasLevels: true, hasFormats: true, hasDuration: true },
+  { id: 'culture', group: 'english', hasLevels: false, hasFormats: true, hasDuration: true },
+  { id: 'spGeneral', group: 'spanish', hasLevels: true, hasFormats: true, hasDuration: true },
+  { id: 'spAcademic', group: 'spanish', hasLevels: true, hasFormats: true, hasDuration: true },
+  { id: 'spCertification', group: 'spanish', hasLevels: true, hasFormats: true, hasDuration: true },
+  { id: 'spProfessional', group: 'spanish', hasLevels: true, hasFormats: true, hasDuration: true },
+  { id: 'spConversation', group: 'spanish', hasLevels: false, hasFormats: true, hasDuration: true },
+  { id: 'spCorporate', group: 'spanish', hasLevels: false, hasFormats: true, hasDuration: true },
+  { id: 'spCulture', group: 'spanish', hasLevels: true, hasFormats: true, hasDuration: true },
+  { id: 'translation', group: 'translation', hasLevels: false, hasFormats: false, hasDuration: false },
+]
 
 export default function Programs() {
   const { t } = useTranslation()
   const [active, setActive] = useState('all')
 
-  const programs = [
-    {
-      id: 'general',
-      name: t('programs.general.name'),
-      desc: t('programs.general.desc'),
-      session: t('programs.general.session'),
-      duration: t('programs.general.year'),
-      icon: <BookOpen className="text-coral" size={28} />,
-      levels: [
-        { name: t('programs.general.basic') },
-        { name: t('programs.general.intermediate') },
-        { name: t('programs.general.advanced') },
-      ],
-    },
-    {
-      id: 'academic',
-      name: t('programs.academic.name'),
-      desc: t('programs.academic.desc'),
-      session: t('programs.academic.session'),
-      duration: t('programs.academic.months'),
-      icon: <GraduationCap className="text-coral" size={28} />,
-      levels: [
-        { name: t('programs.academic.toefl') },
-        { name: t('programs.academic.ielts') },
-      ],
-    },
-    {
-      id: 'professional',
-      name: t('programs.professional.name'),
-      desc: t('programs.professional.desc'),
-      session: t('programs.professional.session'),
-      duration: t('programs.professional.year'),
-      icon: <Briefcase className="text-coral" size={28} />,
-      levels: [
-        { name: t('programs.professional.business') },
-        { name: t('programs.professional.medical') },
-        { name: t('programs.professional.tourism') },
-        { name: t('programs.professional.it') },
-      ],
-    },
-    {
-      id: 'talking',
-      name: t('programs.talking.name'),
-      desc: t('programs.talking.desc'),
-      session: t('programs.talking.session'),
-      duration: t('programs.talking.enrollment'),
-      icon: <MessageSquare className="text-coral" size={28} />,
-      levels: [
-        { name: 'The Talking Club' },
-      ],
-    },
-    {
-      id: 'corporate',
-      name: t('programs.corporate.name'),
-      desc: t('programs.corporate.desc'),
-      session: t('programs.corporate.session'),
-      duration: t('programs.corporate.duration'),
-      icon: <Building2 className="text-coral" size={28} />,
-      levels: [
-        { name: t('programs.corporate.group') },
-        { name: t('programs.corporate.oneOnOne') },
-        { name: t('programs.corporate.intensive') },
-      ],
-    },
-  ]
+  const programs = programConfig.map((cfg) => ({
+    id: cfg.id,
+    group: cfg.group,
+    name: t(`programs.${cfg.id}.name`),
+    desc: t(`programs.${cfg.id}.desc`),
+    hasFormats: cfg.hasFormats,
+    duration: cfg.hasDuration ? t(`programs.${cfg.id}.duration`) : null,
+    levels: cfg.hasLevels ? t(`programs.${cfg.id}.levels`, { returnObjects: true }) : [],
+    translationItems:
+      cfg.id === 'translation'
+        ? t('programs.translation.translationItems', { returnObjects: true })
+        : null,
+    interpretingItems:
+      cfg.id === 'translation'
+        ? t('programs.translation.interpretingItems', { returnObjects: true })
+        : null,
+  }))
 
   const categoryLabels = {
-    all: t('nav.programs'),
-    general: t('programs.general.name'),
-    academic: t('programs.academic.name'),
-    professional: t('programs.professional.name'),
-    talking: t('programs.talking.name'),
-    corporate: t('programs.corporate.name'),
+    all: t('programs.tabs.all'),
+    english: t('programs.tabs.english'),
+    spanish: t('programs.tabs.spanish'),
+    translation: t('programs.tabs.translation'),
   }
 
-  const filtered = active === 'all' ? programs : programs.filter((p) => p.id === active)
+  const filtered = active === 'all' ? programs : programs.filter((p) => p.group === active)
 
   return (
     <section id="programs" className="py-28 md:py-40 bg-white">
@@ -99,7 +65,6 @@ export default function Programs() {
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-navy max-w-2xl">
               {t('programs.title')}
             </h2>
-            <p className="text-navy/40 text-base max-w-md">{t('programs.subtitle')}</p>
           </div>
         </ScrollReveal>
 

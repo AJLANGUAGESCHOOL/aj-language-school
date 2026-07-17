@@ -16,14 +16,10 @@ export default function HowItWorks() {
     <section id="how-it-works" className="py-28 md:py-40 bg-pink-50">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <ScrollReveal>
-          <p className="text-xs uppercase tracking-[0.2em] text-coral font-medium mb-8">
-            {t('nav.howItWorks')}
-          </p>
-          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-20">
+          <div className="mb-20">
             <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-navy max-w-2xl">
               {t('howItWorks.title')}
             </h2>
-            <p className="text-navy/40 text-base max-w-md">{t('howItWorks.subtitle')}</p>
           </div>
         </ScrollReveal>
 

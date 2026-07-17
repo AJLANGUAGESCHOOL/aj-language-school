@@ -22,9 +22,6 @@ export default function WhatsIncluded() {
           {/* Left: heading */}
           <ScrollReveal>
             <div className="lg:sticky lg:top-32">
-              <p className="text-xs uppercase tracking-[0.2em] text-coral font-medium mb-8">
-                {t('nav.included')}
-              </p>
               <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl text-navy leading-snug mb-4">
                 {t('included.title')}
               </h2>
