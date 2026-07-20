@@ -81,13 +81,13 @@ export default function Contact() {
             </p>
             <div className="flex flex-wrap gap-4">
               <a
-                href="https://www.instagram.com/aj.language.school.official"
+                href="https://www.instagram.com/aj.language.school"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2.5 px-5 py-3 bg-pink-50 hover:bg-pink-100 transition-colors duration-300 rounded-full text-sm font-medium text-navy"
               >
                 <Instagram size={16} className="text-coral" />
-                @aj.language.school.official
+                @aj.language.school
               </a>
               <a
                 href="https://www.tiktok.com/@ajlanguageschool"
